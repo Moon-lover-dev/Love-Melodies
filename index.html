@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+
+<!-- SECURITY HEADERS -->
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data: https:; connect-src 'self';">
+<meta http-equiv="Referrer-Policy" content="no-referrer">
+<meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+
+<title>For You ♡ - Love Melodies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ==================== LOCK SCREEN ==================== -->
+<div class="lock" id="lock">
+  <div class="lock-text">Slide to open ♡</div>
+  <div class="unlock-bar" id="unlockBar">
+    <div class="unlock-handle" id="unlockHandle"></div>
+  </div>
+</div>
+
+<!-- ==================== SONG SELECTION PAGE ==================== -->
+<div class="song-select hidden" id="songSelect">
+  <div class="select-title">Choose your love melody to play for your beloved one ❤️</div>
+  
+  <div class="songs-grid">
+    <!-- Song 1 -->
+    <div class="song-card" data-song="song1.mp4" data-vinyl="vinyl1.png" data-title="Our Memory" data-artist="You & Me" data-start="0">
+      <img src="vinyl1.png" class="song-vinyl" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%23333%22%20stroke%3D%22%23ffd700%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2210%22%20fill%3D%22%23ffd700%22%2F%3E%3C%2Fsvg%3E'">
+      <div class="song-info">
+        <div class="song-title">Raindance</div>
+        <div class="song-artist">Dave & Tems</div>
+      </div>
+    </div>
+    
+    <!-- Song 2 -->
+    <div class="song-card" data-song="song2.mp4" data-vinyl="vinyl2.png" data-title="First Dance" data-artist="Love Story" data-start="0">
+      <img src="vinyl2.png" class="song-vinyl" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%23333%22%20stroke%3D%22%23ffd700%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2210%22%20fill%3D%22%23ffd700%22%2F%3E%3C%2Fsvg%3E'">
+      <div class="song-info">
+        <div class="song-title">Best Part</div>
+        <div class="song-artist">Daniel Ceasar & H.E.R</div>
+      </div>
+    </div>
+    
+    <!-- Song 3 -->
+    <div class="song-card" data-song="song3.mp4" data-vinyl="vinyl3.png" data-title="Perfect Moment" data-artist="Just Us" data-start="0">
+      <img src="vinyl3.png" class="song-vinyl" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%23333%22%20stroke%3D%22%23ffd700%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2210%22%20fill%3D%22%23ffd700%22%2F%3E%3C%2Fsvg%3E'">
+      <div class="song-info">
+        <div class="song-title">Until I Found You</div>
+        <div class="song-artist">Stephen Sanchez</div>
+      </div>
+    </div>
+    
+    <!-- Song 4 -->
+    <div class="song-card" data-song="song4.mp4" data-vinyl="vinyl4.png" data-title="Endless Love" data-artist="You & I" data-start="0">
+      <img src="vinyl4.png" class="song-vinyl" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%23333%22%20stroke%3D%22%23ffd700%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2210%22%20fill%3D%22%23ffd700%22%2F%3E%3C%2Fsvg%3E'">
+      <div class="song-info">
+        <div class="song-title">Angel</div>
+        <div class="song-artist">Black Pumas</div>
+      </div>
+    </div>
+    
+    <!-- Song 5 -->
+    <div class="song-card" data-song="song5.mp4" data-vinyl="vinyl5.png" data-title="Sweet Heart" data-artist="My Love" data-start="0">
+      <img src="vinyl5.png" class="song-vinyl" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%23333%22%20stroke%3D%22%23ffd700%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2210%22%20fill%3D%22%23ffd700%22%2F%3E%3C%2Fsvg%3E'">
+      <div class="song-info">
+        <div class="song-title">Diamonds n Pearls</div>
+        <div class="song-artist">OSA</div>
+      </div>
+    </div>
+    
+    <!-- Song 6 -->
+    <div class="song-card" data-song="song6.mp4" data-vinyl="vinyl6.png" data-title="Forever Us" data-artist="Together" data-start="0">
+      <img src="vinyl6.png" class="song-vinyl" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%23333%22%20stroke%3D%22%23ffd700%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2210%22%20fill%3D%22%23ffd700%22%2F%3E%3C%2Fsvg%3E'">
+      <div class="song-info">
+        <div class="song-title">For Tonight</div>
+        <div class="song-artist">Giveon</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== MUSIC PLAYER ==================== -->
+<div class="phone hidden" id="player">
+  <div class="top">Now Playing<br><span id="nowPlayingTitle">Our Memory</span> ♡</div>
+
+  <div class="photos">
+    <img src="p1.jpg" class="active" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+    <img src="p2.jpg" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+    <img src="p3.jpg" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+    <img src="p4.jpg" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+    <img src="p5.jpg" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+    <img src="p6.jpg" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+    <img src="p7.jpg" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+    <img src="p8.jpg" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+    <img src="p9.jpg" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22390%22%20height%3D%22160%22%20viewBox%3D%220%200%20390%20160%22%3E%3Crect%20width%3D%22390%22%20height%3D%22160%22%20fill%3D%22%23332222%22%2F%3E%3Ctext%20x%3D%22195%22%20y%3D%2280%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23ffd700%22%20text-anchor%3D%22middle%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'">
+  </div>
+
+  <div class="message">Wind it to hear my heart <span>♡</span></div>
+
+  <div class="vinyl-box">
+    <img src="vinyl1.png" class="vinyl" id="vinyl" alt="vinyl" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%23333%22%20stroke%3D%22%23ffd700%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2210%22%20fill%3D%22%23ffd700%22%2F%3E%3C%2Fsvg%3E'">
+  </div>
+
+  <div class="waveform" id="waveform"></div>
+
+  <div class="wind-box" id="windBox">
+    <div class="track"></div>
+    <div class="handle" id="handle"></div>
+  </div>
+
+  <!-- BUTTONS UNDER PHONE -->
+  <div class="player-buttons">
+    <button class="action-btn" id="chooseAnotherBtn">← Choose Another Song</button>
+    <button class="action-btn share-btn" id="shareLoveBtn">Share Your Love ❤️</button>
+  </div>
+</div>
+
+<!-- ==================== SHARE POPUP ==================== -->
+<div class="share-popup hidden" id="sharePopup">
+  <div class="share-content">
+    <h3>Share this love melody ❤️</h3>
+    <p>Copy the link below and send it to your special someone:</p>
+    <div class="share-link-container">
+      <input type="text" id="shareLinkInput" readonly value="https://yourwebsite.com">
+      <button id="copyLinkBtn">Copy</button>
+    </div>
+    <button class="close-popup" id="closeSharePopup">Close</button>
+  </div>
+</div>
+
+<!-- ==================== LOVE POPUP ==================== -->
+<div class="love hidden" id="lovePopup">
+  I love you ♡
+</div>
+
+<!-- ==================== FINAL MESSAGE ==================== -->
+<div class="final hidden" id="finalMsg">
+  You are my favorite place in this world ♡
+</div>
+
+<!-- ==================== AUDIO ==================== -->
+<audio id="audio" preload="metadata">
+  <source src="song1.mp4" type="audio/mp4">
+  Your browser does not support the audio element.
+</audio>
+
+<!-- NOSCRIPT MESSAGE -->
+<noscript>
+  <div style="position:fixed; top:0; left:0; width:100%; background:#ffd700; color:#000; text-align:center; padding:20px; z-index:9999;">
+    Please enable JavaScript for the full experience ❤️
+  </div>
+</noscript>
+
+<script src="script.js" defer></script>
+</body>
+</html>
